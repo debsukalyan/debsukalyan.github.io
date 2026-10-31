@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>@chintaa_money | Brand Rate Card</title>
+<style>
+:root{
+  --ink:#11162f;
+  --muted:#666b7a;
+  --paper:#fffdf7;
+  --white:#ffffff;
+  --yellow:#ffe27a;
+  --pink:#ff6d9e;
+  --violet:#7567ff;
+  --blue:#4b88ff;
+  --mint:#59d8b2;
+  --orange:#ffa444;
+  --line:#e7e1d7;
+  --shadow:0 16px 38px rgba(17,22,47,.08);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  background:
+    linear-gradient(rgba(17,22,47,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(17,22,47,.04) 1px,transparent 1px),
+    var(--paper);
+  background-size:48px 48px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:30px 24px 42px}
+.top{
+  display:flex;justify-content:space-between;gap:22px;align-items:center;
+  margin-bottom:22px;
+}
+.identity{display:flex;align-items:center;gap:14px}
+.avatar{
+  width:64px;height:64px;border-radius:50%;object-fit:cover;
+  border:3px solid white;box-shadow:0 0 0 2px var(--ink),0 6px 0 var(--yellow);
+}
+.name{font-size:17px;font-weight:950;letter-spacing:.01em}
+.handle{font-size:13px;color:var(--violet);font-weight:850;margin-top:4px}
+.follow{
+  padding:10px 15px;border:2px solid var(--ink);border-radius:999px;background:white;
+  font-size:13px;font-weight:900;box-shadow:4px 4px 0 var(--ink);
+}
+.hero{
+  display:grid;grid-template-columns:1.35fr .65fr;gap:16px;margin-bottom:16px;
+}
+.hero-main,.audience-card{
+  border:2px solid var(--ink);border-radius:28px;box-shadow:var(--shadow);
+}
+.hero-main{background:white;padding:38px 40px;position:relative;overflow:hidden}
+.hero-main:after{
+  content:"";position:absolute;width:210px;height:210px;border-radius:50%;
+  background:#eeeaff;right:-70px;top:-95px;
+}
+.kicker{
+  display:inline-block;padding:7px 10px;border:1.5px solid var(--ink);border-radius:999px;
+  background:var(--yellow);font-size:11px;font-weight:950;text-transform:uppercase;letter-spacing:.08em;
+  position:relative;z-index:1;
+}
+h1{
+  margin:16px 0 12px;font-size:clamp(42px,6.4vw,72px);line-height:.94;
+  letter-spacing:-.06em;max-width:730px;position:relative;z-index:1;
+}
+.hero-sub{
+  color:#3d4052;font-size:17px;line-height:1.5;max-width:660px;position:relative;z-index:1;
+}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;position:relative;z-index:1}
+.pill{
+  padding:8px 11px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;
+  font-size:12px;font-weight:850;
+}
+.pill:nth-child(2){background:#eafbf5}
+.pill:nth-child(3){background:#edf4ff}
+.audience-card{
+  background:var(--ink);color:white;padding:30px;display:flex;flex-direction:column;justify-content:space-between;
+}
+.audience-number{font-size:64px;font-weight:950;letter-spacing:-.07em;line-height:1}
+.audience-label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:900;color:#cfd2df}
+.audience-copy{font-size:14px;line-height:1.55;color:#e7e8ee;margin-top:20px}
+.section{margin-top:18px}
+.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:12px}
+.section-title{font-size:26px;font-weight:950;letter-spacing:-.035em}
+.section-note{font-size:12px;color:var(--muted);text-align:right}
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.who-card{
+  min-height:116px;padding:18px;border:1.5px solid var(--line);border-radius:19px;background:white;
+  box-shadow:0 8px 22px rgba(17,22,47,.04);
+}
+.who-card strong{display:block;font-size:15px;margin-bottom:7px}
+.who-card span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted)}
+.who-card:nth-child(1){border-top:5px solid var(--violet)}
+.who-card:nth-child(2){border-top:5px solid var(--pink)}
+.who-card:nth-child(3){border-top:5px solid var(--blue)}
+.who-card:nth-child(4){border-top:5px solid var(--mint)}
+.rates{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.rate{
+  border:1.5px solid var(--line);border-radius:22px;background:white;padding:21px;
+  min-height:220px;display:flex;flex-direction:column;box-shadow:0 10px 26px rgba(17,22,47,.05);
+}
+.rate.featured{background:var(--ink);color:white;border-color:var(--ink)}
+.rate-tag{font-size:10px;text-transform:uppercase;letter-spacing:.09em;font-weight:950;color:var(--violet)}
+.featured .rate-tag{color:var(--yellow)}
+.rate-name{font-size:20px;font-weight:950;margin-top:10px}
+.price{font-size:35px;font-weight:950;letter-spacing:-.045em;margin:3px 0 14px}
+.rate ul{margin:auto 0 0;padding:0;list-style:none}
+.rate li{font-size:12.5px;line-height:1.45;color:var(--muted);margin-top:7px;padding-left:15px;position:relative}
+.featured li{color:#d8dae4}
+.rate li:before{content:"•";position:absolute;left:0;font-weight:900;color:var(--pink)}
+.footer-note{
+  margin-top:16px;padding:14px 16px;border-radius:16px;background:#fff4cb;border:1.5px solid #ead582;
+  display:flex;justify-content:space-between;gap:16px;align-items:center;
+  font-size:12.5px;line-height:1.45;
+}
+.footer-note b{font-weight:950}
+.cta{font-weight:950;white-space:nowrap;color:var(--violet)}
+footer{display:flex;justify-content:space-between;gap:16px;margin-top:18px;color:var(--muted);font-size:10.5px}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .who,.rates{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .wrap{padding:18px 14px 30px}
+  .top{align-items:flex-start}
+  .follow{font-size:11px;padding:8px 10px}
+  .avatar{width:56px;height:56px}
+  .hero-main{padding:28px 22px}
+  .audience-card{padding:24px}
+  .who,.rates{grid-template-columns:1fr}
+  .section-head{align-items:flex-start;flex-direction:column}
+  .section-note{text-align:left}
+  .footer-note,footer{flex-direction:column;align-items:flex-start}
+}
+@media print{
+  body{background:white}
+  .wrap{max-width:none;padding:10mm}
+  .follow{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="identity">
+      <img class="avatar" src="data:image/png;base64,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" />
+      <div>
+        <div class="name">@chintaa_money</div>
+        <div class="handle">Brand rate card</div>
+      </div>
+    </div>
+    <button class="follow" type="button">Follow for updates</button>
+  </div>
+
+  <section class="hero">
+    <div class="hero-main">
+      <div class="kicker">Creator economy</div>
+      <h1>Research-backed storytelling for thoughtful brands.</h1>
+      <p class="hero-sub">I craft high-trust educational content, short-form video strategy, and audience-first campaigns for brands that want credible, human storytelling.</p>
+      <div class="pill-row">
+        <span class="pill">Neuroscience + media</span>
+        <span class="pill">Brand storytelling</span>
+        <span class="pill">Campaign strategy</span>
+      </div>
+    </div>
+
+    <aside class="audience-card">
+      <div>
+        <div class="audience-number">19.3K</div>
+        <div class="audience-label">Audience</div>
+      </div>
+      <div class="audience-copy">Reach across science, psychology, education, and social learning audiences who value clarity, evidence, and thoughtful ideas.</div>
+    </aside>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div class="section-title">Who this is for</div>
+      <div class="section-note">Built for aligned brands, founders and education-led teams</div>
+    </div>
+    <div class="who">
+      <div class="who-card">
+        <strong>Education brands</strong>
+        <span>Institutes, learning products and study communities needing deeper trust.</span>
+      </div>
+      <div class="who-card">
+        <strong>Health & wellness</strong>
+        <span>Products rooted in behaviour, cognition, habit building and self-improvement.</span>
+      </div>
+      <div class="who-card">
+        <strong>Research-led startups</strong>
+        <span>Teams translating complex ideas into memorable, persuasive narratives.</span>
+      </div>
+      <div class="who-card">
+        <strong>Purpose-driven campaigns</strong>
+        <span>Brands that want thoughtful creative without losing momentum or conversion.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div class="section-title">Rate card</div>
+      <div class="section-note">Flexible packages for campaigns, content, and consulting</div>
+    </div>
+
+    <div class="rates">
+      <div class="rate">
+        <div class="rate-tag">Starter</div>
+        <div class="rate-name">One-off post</div>
+        <div class="price">₹7,500</div>
+        <ul>
+          <li>Single short-form video concept</li>
+          <li>Hook + script guidance</li>
+          <li>Platform-ready creative direction</li>
+          <li>1 revision round</li>
+        </ul>
+      </div>
+
+      <div class="rate">
+        <div class="rate-tag">Campaign</div>
+        <div class="rate-name">3 content pack</div>
+        <div class="price">₹18,000</div>
+        <ul>
+          <li>3 reels/short-form assets</li>
+          <li>Content strategy direction</li>
+          <li>Brand message alignment</li>
+          <li>2 revision rounds</li>
+        </ul>
+      </div>
+
+      <div class="rate featured">
+        <div class="rate-tag">Most booked</div>
+        <div class="rate-name">Brand sprint</div>
+        <div class="price">₹35,000</div>
+        <ul>
+          <li>Content planning sprint</li>
+          <li>Campaign narrative development</li>
+          <li>Short-form strategy support</li>
+          <li>Priority turnaround</li>
+        </ul>
+      </div>
+
+      <div class="rate">
+        <div class="rate-tag">Retainer</div>
+        <div class="rate-name">Monthly partner</div>
+        <div class="price">₹60,000+</div>
+        <ul>
+          <li>Monthly strategy and content support</li>
+          <li>Ongoing audience insight input</li>
+          <li>Campaign optimization</li>
+          <li>Best for sustained partnerships</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      <div><b>Custom work:</b> Workshops, lectures, strategic consulting, and creator collaborations can be scoped individually.</div>
+      <div class="cta">For partnerships, email hello@chintaa.money</div>
+    </div>
+  </section>
+
+  <footer>
+    <div>© chintaa_money</div>
+    <div>Built for serious, story-first brands</div>
+  </footer>
+</div>
+</body>
+</html>
